@@ -1,0 +1,10 @@
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+
+# Full-resolution photos. Some carry GPS data or student numbers.
+originals/
+# Photos awaiting the photographer's permission.
+media/restricted/
